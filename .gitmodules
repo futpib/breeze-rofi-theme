@@ -1,6 +1,8 @@
 [submodule "breeze"]
 	path = breeze
 	url = https://github.com/KDE/breeze.git
+	shallow = true
 [submodule "rofi"]
 	path = rofi
 	url = https://github.com/davatorium/rofi.git
+	shallow = true

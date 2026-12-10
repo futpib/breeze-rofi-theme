@@ -18,6 +18,7 @@ yay -S breeze-rofi-theme-git
 ## Manual build
 
 ```bash
+git submodule update --init --depth=1
 yarn
 yarn gulp
 ```
